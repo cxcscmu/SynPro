@@ -1,5 +1,7 @@
 # SynPro: Model-Aware Synthetic Data Generation for Data-Bound LLM Pretraining
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-orange)](LICENSE)
+
 [![Paper](https://img.shields.io/badge/paper-arXiv-red)](https://arxiv.org/pdf/2605.17849)
 
 > LLM pretraining is shifting from a compute-bound to a data-bound regime, as the supply of high-quality human (organic) text can no longer match scaling demands. SynPro is a model-aware synthetic data generation framework that continuously supplies effective data in the data-bound scaling regime.
@@ -218,3 +220,7 @@ If you find this work useful, please consider citing:
   year={2026}
 }
 ```
+
+## License
+
+MITNC-1.0 (`LICENSE`). Bundled third-party code (`third_party_licenses/`) keeps its original license.
